@@ -1,0 +1,121 @@
+/* ===== Tổng thể ===== */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    font-size: 90%;
+    color: #333;
+    background: linear-gradient(135deg, #f5fdfc, #dff5f4);
+    margin: 2em auto;
+    padding: 2em;
+    width: 480px;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 128, 128, 0.15);
+}
+
+/* ===== Tiêu đề ===== */
+h1 {
+    font-size: 150%;
+    color: #008080;
+    text-align: center;
+    margin-bottom: 1em;
+    letter-spacing: 0.5px;
+}
+h2 {
+    font-size: 120%;
+    color: #006666;
+    margin-top: 1.5em;
+    border-bottom: 2px solid #00b3b3;
+    padding-bottom: 0.2em;
+}
+
+/* ===== Nhãn và ô nhập ===== */
+label {
+    display: inline-block;
+    width: 7em;
+    margin-bottom: 0.5em;
+    font-weight: 600;
+    color: #004d4d;
+}
+input[type="text"],
+input[type="email"] {
+    width: calc(100% - 8em);
+    padding: 0.5em 0.7em;
+    border: 1px solid #b2dfdb;
+    border-radius: 6px;
+    outline: none;
+    background-color: #fff;
+    transition: 0.2s;
+}
+input[type="text"]:focus,
+input[type="email"]:focus {
+    border-color: #00a3a3;
+    box-shadow: 0 0 6px rgba(0, 128, 128, 0.3);
+}
+
+span {
+    display: inline-block;
+    margin-left: 0.5em;
+    color: #cc0000;
+    font-size: 0.9em;
+}
+
+/* ===== Nút ===== */
+button, input[type="submit"] {
+    display: block;
+    width: 100%;
+    margin-top: 1em;
+    background-color: #009999;
+    color: white;
+    border: none;
+    padding: 0.7em 1em;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.25s;
+}
+button:hover, input[type="submit"]:hover {
+    background-color: #007f7f;
+}
+
+/* ===== Bảng ===== */
+table {
+    margin-top: 1.5em;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 128, 128, 0.15);
+}
+th {
+    background-color: #008080;
+    color: white;
+    text-align: left;
+    padding: 0.75em;
+    font-weight: 600;
+    letter-spacing: 0.3px;
+}
+td {
+    border-top: 1px solid #d9f0f0;
+    padding: 0.7em;
+}
+tr:nth-child(even) {
+    background-color: #f2fbfa;
+}
+tr:hover {
+    background-color: #e0f7f6;
+    transition: 0.2s;
+}
+.right {
+    text-align: right;
+}
+
+/* ===== Tiện ích ===== */
+.pad_top {
+    padding-top: 0.25em;
+}
+.margin_left {
+    margin-left: 0.5em;
+}
+br {
+    clear: both;
+}
